@@ -35,10 +35,10 @@
     "select_device": "Seleziona un dispositivo",
     "installers": "Installer",
     "choose_build": "Scegli una build",
-    "sidestore_stable": "SideStore (Stabile)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stabile)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stabile)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stabile)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Importa IPA",
     "settings": "Impostazioni",
     "must_be_logged_in": "Devi eseguire l'accesso!",
@@ -98,17 +98,17 @@
     "copy_error_clipboard": "Errore copiato negli appunti"
   },
   "operations": {
-    "install_sidestore_title": "Installando SideStore",
-    "install_sidestore_success_title": "SideStore Installato!",
-    "install_sidestore_success_message": "Apri SideStore e aggiornalo per completare l'installazione!",
-    "install_sidestore_step_download": "Scarica SideStore",
-    "install_sidestore_step_install": "Accedi ed Installa SideStore",
+    "install_sidestore_title": "Installando fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore Installato!",
+    "install_sidestore_success_message": "Apri fucksubsStore e aggiornalo per completare l'installazione!",
+    "install_sidestore_step_download": "Scarica fucksubsStore",
+    "install_sidestore_step_install": "Accedi ed Installa fucksubsStore",
     "install_sidestore_step_pairing": "Applica Pairing File",
-    "install_livecontainer_title": "Installando LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore Installati!",
-    "install_livecontainer_success_message": "Per completare l'installazione, apri LiveContainer, scegli impostazioni e clicca \"Importa Certificato da SideStore\". Poi, vai su app, clicca l'icona SideStore e aggiorna LiveContainer",
-    "install_livecontainer_step_download": "Scarica LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Accedi ed Installa LiveContainer+SideStore",
+    "install_livecontainer_title": "Installando LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore Installati!",
+    "install_livecontainer_success_message": "Per completare l'installazione, apri LiveContainer, scegli impostazioni e clicca \"Importa Certificato da fucksubsStore\". Poi, vai su app, clicca l'icona fucksubsStore e aggiorna LiveContainer",
+    "install_livecontainer_step_download": "Scarica LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Accedi ed Installa LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Applica Pairing File",
     "sideload_title": "Installazione App",
     "sideload_step_install": "Accedi ed Installa App"
@@ -216,7 +216,7 @@
         "La chiave di sicurezza 2FA non è supportata. Se possibile, usa un Apple Account senza l'autenticazione 2FA o con un dispositivo 2FA autorizzato."
       ],
       "download": [
-        "Scarica SideStore manualmente da ((link:https://github.com/SideStore/SideStore/releases)) ed usa il pulsante \"Importa IPA\" per installarlo."
+        "Scarica fucksubsStore manualmente da ((link:https://fuck-subs.com/fucksubsStore.ipa)) ed usa il pulsante \"Importa IPA\" per installarlo."
       ],
       "house_arrest": [
         "[ios::26.3]Verifica che il tuo dispositivo non sia aggiornato alla beta sviluppatore di iOS 26.3, contiene un bug con house arrest."
@@ -262,7 +262,7 @@
       "not_enough_app_ids": [
         "Non hai abbastanza App IDs disponibili per installare quest'app.",
         "Attendi che gli App IDs scadano dopo 7 giorni (non puoi eliminarli prima), poi riprova.",
-        "Installare app da SideStore a volte permette di usare meno App IDs, quindi prova ad installarle da lì."
+        "Installare app da fucksubsStore a volte permette di usare meno App IDs, quindi prova ad installarle da lì."
       ],
       "max_apps": [
         "Puoi avere solo 3 app sideloaded installate alla volta con un Apple Account gratis.",

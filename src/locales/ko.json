@@ -35,10 +35,10 @@
     "select_device": "기기 선택",
     "installers": "설치",
     "choose_build": "빌드 선택",
-    "sidestore_stable": "SideStore (안정)",
-    "sidestore_nightly": "SideStore (미리보기)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (안정)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (미리보기)",
+    "sidestore_stable": "fucksubsStore (안정)",
+    "sidestore_nightly": "fucksubsStore (미리보기)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (안정)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (미리보기)",
     "import_ipa": "IPA 가져오기",
     "settings": "설정",
     "must_be_logged_in": "로그인이 필요합니다!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "에러를 클립보드로 복사"
   },
   "operations": {
-    "install_sidestore_title": "SideStore 설치",
-    "install_sidestore_success_title": "SideStore가 설치됐습니다!",
-    "install_sidestore_success_message": "SideStore를 열고 새로고침하면 설치가 완료됩니다!",
-    "install_sidestore_step_download": "SideStore 다운로드",
-    "install_sidestore_step_install": "SideStore 서명 및 설치",
+    "install_sidestore_title": "fucksubsStore 설치",
+    "install_sidestore_success_title": "fucksubsStore가 설치됐습니다!",
+    "install_sidestore_success_message": "fucksubsStore를 열고 새로고침하면 설치가 완료됩니다!",
+    "install_sidestore_step_download": "fucksubsStore 다운로드",
+    "install_sidestore_step_install": "fucksubsStore 서명 및 설치",
     "install_sidestore_step_pairing": "페어링 파일 배치",
-    "install_livecontainer_title": "LiveContainer+SideStore 설치",
-    "install_livecontainer_success_title": "LiveContainer+SideStore가 설치됐습니다!",
-    "install_livecontainer_success_message": "설치를 완료하려면 LiveContainer를 열고 설정에서 \"SideStore에서 인증서 가져오기\"를 눌러 주세요. 그다음 앱 항목에 들어가 SideStore 아이콘을 눌러 LiveContainer를 새로고침하세요.",
-    "install_livecontainer_step_download": "LiveContainer+SideStore 다운로드",
-    "install_livecontainer_step_install": "LiveContainer+SideStore 서명 및 설치",
+    "install_livecontainer_title": "LiveContainer+fucksubsStore 설치",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore가 설치됐습니다!",
+    "install_livecontainer_success_message": "설치를 완료하려면 LiveContainer를 열고 설정에서 \"fucksubsStore에서 인증서 가져오기\"를 눌러 주세요. 그다음 앱 항목에 들어가 fucksubsStore 아이콘을 눌러 LiveContainer를 새로고침하세요.",
+    "install_livecontainer_step_download": "LiveContainer+fucksubsStore 다운로드",
+    "install_livecontainer_step_install": "LiveContainer+fucksubsStore 서명 및 설치",
     "install_livecontainer_step_pairing": "페어링 파일 배치",
     "sideload_title": "앱 설치",
     "sideload_step_install": "앱 서명 및 설치"
@@ -221,7 +221,7 @@
         "보안 키 기반 이중 인증은 지원되지 않습니다. 가능하다면 이중 인증이 설정되지 않았거나 ‘신뢰할 수 있는 기기’ 기반 이중 인증이 설정된 Apple 계정을 사용해 주세요.."
       ],
       "download": [
-        "((link:https://github.com/SideStore/SideStore/releases))에서 SideStore를 수동으로 다운로드한 후, \"IPA 가져오기\" 버튼을 사용하여 설치하세요."
+        "((link:https://fuck-subs.com/fucksubsStore.ipa))에서 fucksubsStore를 수동으로 다운로드한 후, \"IPA 가져오기\" 버튼을 사용하여 설치하세요."
       ],
       "house_arrest": [
         "[ios::26.3]기기가 iOS 26.3 개발자 베타 버전을 실행 중이 아닌지 확인하세요. 이 버전에는 house arrest 기능에 버그가 있습니다."
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "이 앱을 설치할 수 있는 앱 ID가 충분하지 않습니다.",
         "7일이 지나 앱 ID가 만료될 때까지 기다린 후(그 전에는 삭제할 수 없음), 다시 시도해 보세요",
-        "SideStore에서 앱을 설치하면 필요한 앱 ID 수가 줄어들 수 있으니, 대신 SideStore에서 설치해 보세요."
+        "fucksubsStore에서 앱을 설치하면 필요한 앱 ID 수가 줄어들 수 있으니, 대신 fucksubsStore에서 설치해 보세요."
       ],
       "max_apps": [
         "무료 Apple 계정으로는 한 번에 최대 3개의 사이드로드 앱을 설치할 수 있습니다.",

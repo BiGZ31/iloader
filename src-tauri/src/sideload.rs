@@ -175,8 +175,8 @@ pub async fn install_sidestore_operation(
         return op.fail(
             "pairing",
             AppError::HouseArrest(
-                "SideStore's not found".into(),
-                "The device did not report SideStore's bundle ID as installed".into(),
+                "fucksubsStore not found".into(),
+                "The device did not report fucksubsStore as installed".into(),
             ),
         );
     }

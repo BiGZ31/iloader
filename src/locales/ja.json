@@ -35,10 +35,10 @@
     "select_device": "デバイスを選択してください",
     "installers": "インストーラー",
     "choose_build": "ビルドを選択",
-    "sidestore_stable": "SideStore (Stable)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stable)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stable)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stable)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "IPAをインポート",
     "settings": "設定",
     "must_be_logged_in": "ログインが必要です！",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "エラー内容をクリップボードにコピー"
   },
   "operations": {
-    "install_sidestore_title": "SideStoreをインストール中",
-    "install_sidestore_success_title": "SideStoreのインストール完了！",
-    "install_sidestore_success_message": "SideStoreを開き、Refresh（更新）してインストールを完了させてください！",
-    "install_sidestore_step_download": "SideStoreをダウンロード中",
-    "install_sidestore_step_install": "SideStoreを署名してインストール中",
+    "install_sidestore_title": "fucksubsStoreをインストール中",
+    "install_sidestore_success_title": "fucksubsStoreのインストール完了！",
+    "install_sidestore_success_message": "fucksubsStoreを開き、Refresh（更新）してインストールを完了させてください！",
+    "install_sidestore_step_download": "fucksubsStoreをダウンロード中",
+    "install_sidestore_step_install": "fucksubsStoreを署名してインストール中",
     "install_sidestore_step_pairing": "ペアリングファイルを配置中",
-    "install_livecontainer_title": "LiveContainer+SideStoreをインストール中",
-    "install_livecontainer_success_title": "LiveContainer+SideStoreのインストール完了！",
-    "install_livecontainer_success_message": "インストールを完了するには、LiveContainerを開き、設定から「Import Certificate From SideStore」をクリックしてください。その後、アプリ一覧からSideStoreアイコンをクリックし、LiveContainerをリフレッシュしてください。",
-    "install_livecontainer_step_download": "LiveContainer+SideStoreをダウンロード中",
-    "install_livecontainer_step_install": "LiveContainer+SideStoreを署名してインストール中",
+    "install_livecontainer_title": "LiveContainer+fucksubsStoreをインストール中",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStoreのインストール完了！",
+    "install_livecontainer_success_message": "インストールを完了するには、LiveContainerを開き、設定から「Import Certificate From fucksubsStore」をクリックしてください。その後、アプリ一覧からfucksubsStoreアイコンをクリックし、LiveContainerをリフレッシュしてください。",
+    "install_livecontainer_step_download": "LiveContainer+fucksubsStoreをダウンロード中",
+    "install_livecontainer_step_install": "LiveContainer+fucksubsStoreを署名してインストール中",
     "install_livecontainer_step_pairing": "ペアリングファイルを配置中",
     "sideload_title": "アプリをインストール中",
     "sideload_step_install": "アプリを署名してインストール中"
@@ -220,9 +220,6 @@
         "解決しない場合は、別のApple IDで試してみてください。",
         "セキュリティキーによる2要素認証はサポートされていません。可能であれば2要素認証がないApple IDを使用するか、信頼済みデバイスによる2要素認証を使用してください。"
       ],
-      "download": [
-        "((link:https://github.com/SideStore/SideStore/releases)) から手動でSideStoreをダウンロードし、「IPAをインポート」ボタンを使ってインストールしてください。"
-      ],
       "house_arrest": [
         "[ios::26.3]house arrest（アプリのファイル領域アクセス）に不具合があるため、デバイスが iOS 26.3 の開発者ベータでないことを確認してください。"
       ],
@@ -271,7 +268,7 @@
       "not_enough_app_ids": [
         "このアプリをインストールするのに十分なApp IDがありません。",
         "App IDが7日後に期限切れになるのを待ってから、もう一度試してください（それより早く削除することはできません）。",
-        "SideStoreでアプリをインストールするとApp IDを節約できる場合があるため、代わりにそちらから試してください。"
+        "fucksubsStoreでアプリをインストールするとApp IDを節約できる場合があるため、代わりにそちらから試してください。"
       ],
       "max_apps": [
         "無料のApple IDではサイドロードしたアプリを一度に三つまでしかインストールできません。",

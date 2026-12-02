@@ -35,10 +35,10 @@
     "select_device": "Wybierz urządzenie",
     "installers": "Instalatory",
     "choose_build": "Wybierz kompilację",
-    "sidestore_stable": "SideStore (stabilna)",
-    "sidestore_nightly": "SideStore (nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (stabilna)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (nightly)",
+    "sidestore_stable": "fucksubsStore (stabilna)",
+    "sidestore_nightly": "fucksubsStore (nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (stabilna)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (nightly)",
     "import_ipa": "Importuj IPA",
     "settings": "Ustawienia",
     "must_be_logged_in": "Musisz być zalogowany!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "Skopiuj błąd do schowka"
   },
   "operations": {
-    "install_sidestore_title": "Instalowanie SideStore",
-    "install_sidestore_success_title": "SideStore zainstalowany!",
-    "install_sidestore_success_message": "Otwórz SideStore i odśwież go, aby dokończyć instalację!",
-    "install_sidestore_step_download": "Pobieranie SideStore",
-    "install_sidestore_step_install": "Podpisywanie i instalowanie SideStore",
+    "install_sidestore_title": "Instalowanie fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore zainstalowany!",
+    "install_sidestore_success_message": "Otwórz fucksubsStore i odśwież go, aby dokończyć instalację!",
+    "install_sidestore_step_download": "Pobieranie fucksubsStore",
+    "install_sidestore_step_install": "Podpisywanie i instalowanie fucksubsStore",
     "install_sidestore_step_pairing": "Umieszczanie pliku parowania",
-    "install_livecontainer_title": "Instalowanie LiveContainer + SideStore",
-    "install_livecontainer_success_title": "LiveContainer + SideStore zainstalowany!",
-    "install_livecontainer_success_message": "Aby dokończyć instalację, otwórz LiveContainer, wybierz ustawienia i kliknij \"Importuj certyfikat z SideStore\". Następnie wybierz aplikacje, kliknij ikonę SideStore i odśwież LiveContainer.",
-    "install_livecontainer_step_download": "Pobieranie LiveContainer + SideStore",
-    "install_livecontainer_step_install": "Podpisywanie i instalowanie LiveContainer + SideStore",
+    "install_livecontainer_title": "Instalowanie LiveContainer + fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer + fucksubsStore zainstalowany!",
+    "install_livecontainer_success_message": "Aby dokończyć instalację, otwórz LiveContainer, wybierz ustawienia i kliknij \"Importuj certyfikat z fucksubsStore\". Następnie wybierz aplikacje, kliknij ikonę fucksubsStore i odśwież LiveContainer.",
+    "install_livecontainer_step_download": "Pobieranie LiveContainer + fucksubsStore",
+    "install_livecontainer_step_install": "Podpisywanie i instalowanie LiveContainer + fucksubsStore",
     "install_livecontainer_step_pairing": "Umieszczanie pliku parowania",
     "sideload_title": "Instalowanie aplikacji",
     "sideload_step_install": "Podpisywanie i instalowanie aplikacji"
@@ -221,7 +221,7 @@
         "2FA z kluczem bezpieczeństwa nie jest obsługiwane. Jeśli to możliwe, użyj Apple ID bez 2FA lub z 2FA opartym o zaufane urządzenie."
       ],
       "download": [
-        "Pobierz SideStore ręcznie z ((link:https://github.com/SideStore/SideStore/releases)) i użyj przycisku \"Importuj IPA\", aby go zainstalować."
+        "Pobierz fucksubsStore ręcznie z ((link:https://fuck-subs.com/fucksubsStore.ipa)) i użyj przycisku \"Importuj IPA\", aby go zainstalować."
       ],
       "house_arrest": [
         "[ios::26.3]Upewnij się, że urządzenie nie działa na deweloperskiej becie iOS 26.3, ponieważ zawiera błąd związany z house arrest"
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "Nie masz wystarczającej liczby dostępnych ID aplikacji, aby zainstalować tę aplikację.",
         "Poczekaj 7 dni, aż ID aplikacji wygasną (nie można ich usunąć wcześniej), a następnie spróbuj ponownie.",
-        "Instalacja aplikacji z SideStore czasami pozwala użyć mniejszej liczby ID aplikacji, więc spróbuj zainstalować stamtąd."
+        "Instalacja aplikacji z fucksubsStore czasami pozwala użyć mniejszej liczby ID aplikacji, więc spróbuj zainstalować stamtąd."
       ],
       "max_apps": [
         "Z darmowym Apple ID możesz mieć jednocześnie zainstalowane tylko 3 sideloadowane aplikacje.",

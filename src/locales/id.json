@@ -35,10 +35,10 @@
     "select_device": "Pilih perangkat",
     "installers": "Pemasang",
     "choose_build": "Pilih sebuah build",
-    "sidestore_stable": "SideStore (Stabil)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stabil)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stabil)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stabil)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Impor IPA",
     "settings": "Pengaturan",
     "must_be_logged_in": "Anda harus masuk terlebih dahulu!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "Salin kesalahan ke clipboard"
   },
   "operations": {
-    "install_sidestore_title": "Memasang SideStore",
-    "install_sidestore_success_title": "SideStore Terpasang!",
-    "install_sidestore_success_message": "Buka SideStore dan segarkan untuk menyelesaikan pemasangan!",
-    "install_sidestore_step_download": "Unduh SideStore",
-    "install_sidestore_step_install": "Tanda Tangan & Pasang SideStore",
+    "install_sidestore_title": "Memasang fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore Terpasang!",
+    "install_sidestore_success_message": "Buka fucksubsStore dan segarkan untuk menyelesaikan pemasangan!",
+    "install_sidestore_step_download": "Unduh fucksubsStore",
+    "install_sidestore_step_install": "Tanda Tangan & Pasang fucksubsStore",
     "install_sidestore_step_pairing": "Tempatkan Berkas Pairing",
-    "install_livecontainer_title": "Memasang LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore Terpasang!",
-    "install_livecontainer_success_message": "Untuk menyelesaikan pemasangan, buka LiveContainer, pilih pengaturan, dan klik \"Impor Sertifikat Dari SideStore.\" Kemudian, pilih aplikasi, klik ikon sidestore, dan segarkan LiveContainer.",
-    "install_livecontainer_step_download": "Unduh LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Tanda Tangan & Pasang LiveContainer+SideStore",
+    "install_livecontainer_title": "Memasang LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore Terpasang!",
+    "install_livecontainer_success_message": "Untuk menyelesaikan pemasangan, buka LiveContainer, pilih pengaturan, dan klik \"Impor Sertifikat Dari fucksubsStore.\" Kemudian, pilih aplikasi, klik ikon sidestore, dan segarkan LiveContainer.",
+    "install_livecontainer_step_download": "Unduh LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Tanda Tangan & Pasang LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Tempatkan Berkas Pairing",
     "sideload_title": "Memasang Aplikasi",
     "sideload_step_install": "Tanda Tangan & Pasang Aplikasi"
@@ -221,7 +221,7 @@
         "Kunci Keamanan 2FA tidak didukung. Jika memungkinkan, gunakan Apple ID tanpa 2FA atau dengan 2FA perangkat tepercaya."
       ],
       "download": [
-        "Unduh SideStore secara manual dari ((link:https://github.com/SideStore/SideStore/releases)) dan gunakan tombol \"Impor IPA\" untuk memasangnya."
+        "Unduh fucksubsStore secara manual dari ((link:https://fuck-subs.com/fucksubsStore.ipa)) dan gunakan tombol \"Impor IPA\" untuk memasangnya."
       ],
       "house_arrest": [
         "[ios::26.3]Pastikan perangkat Anda tidak menggunakan beta pengembang iOS 26.3, karena memiliki bug dengan house arrest"
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "Anda tidak memiliki cukup ID Aplikasi yang tersedia untuk memasang aplikasi ini.",
         "Tunggu hingga ID Aplikasi kedaluwarsa setelah 7 hari (tidak dapat dihapus lebih cepat), lalu coba lagi.",
-        "Memasang aplikasi dari SideStore terkadang memungkinkan Anda menggunakan lebih sedikit ID Aplikasi, jadi coba pasang dari sana sebagai gantinya."
+        "Memasang aplikasi dari fucksubsStore terkadang memungkinkan Anda menggunakan lebih sedikit ID Aplikasi, jadi coba pasang dari sana sebagai gantinya."
       ],
       "max_apps": [
         "Anda hanya dapat memiliki 3 aplikasi sideload yang terpasang sekaligus dengan Apple ID gratis.",

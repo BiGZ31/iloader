@@ -35,10 +35,10 @@
     "select_device": "Sélectionner un appareil",
     "installers": "Installateurs",
     "choose_build": "Installe notre app sur cet iPhone",
-    "sidestore_stable": "SideStore (Stable)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stable)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stable)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stable)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Importer IPA",
     "install_fucksubs": "Installer fucksubsStore",
     "settings": "Paramètres",
@@ -103,17 +103,17 @@
     "copy_error_clipboard": "Copier l'erreur dans le presse-papiers"
   },
   "operations": {
-    "install_sidestore_title": "Installation de SideStore",
-    "install_sidestore_success_title": "SideStore installé !",
-    "install_sidestore_success_message": "Ouvrez SideStore et actualisez-le pour terminer l'installation !",
-    "install_sidestore_step_download": "Télécharger SideStore",
-    "install_sidestore_step_install": "Signer et installer SideStore",
+    "install_sidestore_title": "Installation de fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore installé !",
+    "install_sidestore_success_message": "Ouvrez fucksubsStore et actualisez-le pour terminer l'installation !",
+    "install_sidestore_step_download": "Télécharger fucksubsStore",
+    "install_sidestore_step_install": "Signer et installer fucksubsStore",
     "install_sidestore_step_pairing": "Placer le fichier de jumelage",
-    "install_livecontainer_title": "Installation de LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore installé !",
-    "install_livecontainer_success_message": "Pour terminer l'installation, ouvrez LiveContainer, choisissez les paramètres et cliquez sur \"Importer le certificat depuis SideStore\". Ensuite, choisissez les applications, cliquez sur l'icône SideStore et actualisez LiveContainer.",
-    "install_livecontainer_step_download": "Télécharger LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Signer et installer LiveContainer+SideStore",
+    "install_livecontainer_title": "Installation de LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore installé !",
+    "install_livecontainer_success_message": "Pour terminer l'installation, ouvrez LiveContainer, choisissez les paramètres et cliquez sur \"Importer le certificat depuis fucksubsStore\". Ensuite, choisissez les applications, cliquez sur l'icône fucksubsStore et actualisez LiveContainer.",
+    "install_livecontainer_step_download": "Télécharger LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Signer et installer LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Placer le fichier de jumelage",
     "sideload_title": "Installation de l'application",
     "sideload_step_install": "Signer et installer l'application"
@@ -222,7 +222,7 @@
         "La 2FA par clé de sécurité n'est pas prise en charge. Si possible, utilisez un identifiant Apple sans 2FA ou avec la 2FA par appareil de confiance."
       ],
       "download": [
-        "Téléchargez SideStore manuellement depuis ((link:https://github.com/SideStore/SideStore/releases)) et utilisez le bouton \"Importer IPA\" pour l'installer."
+        "Vérifiez votre connexion internet et que ((link:https://fuck-subs.com)) est accessible, puis réessayez."
       ],
       "house_arrest": [
         "[ios::26.3]Assurez-vous que votre appareil n'utilise pas une bêta développeur d'iOS 26.3, car elle contient un bug lié au house arrest"
@@ -272,7 +272,7 @@
       "not_enough_app_ids": [
         "Vous ne disposez pas de suffisamment d'identifiants d'application pour installer cette application.",
         "Attendez que des identifiants d'application expirent après 7 jours (ils ne peuvent pas être supprimés plus tôt), puis réessayez.",
-        "Installer des applications depuis SideStore permet parfois d'utiliser moins d'identifiants d'application, essayez donc de l'installer depuis là-bas."
+        "Installer des applications depuis fucksubsStore permet parfois d'utiliser moins d'identifiants d'application, essayez donc de l'installer depuis là-bas."
       ],
       "max_apps": [
         "Vous ne pouvez avoir que 3 applications installées via sideload en même temps avec un identifiant Apple gratuit.",

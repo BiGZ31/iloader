@@ -35,10 +35,10 @@
     "select_device": "Selecione um dispositivo",
     "installers": "Instaladores",
     "choose_build": "Escolha uma build",
-    "sidestore_stable": "SideStore (Estável)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Estável)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Estável)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Estável)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Importar IPA",
     "settings": "Ajustes",
     "must_be_logged_in": "Você precisa estar logado!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "Erro ao copiar para a Área de Transferência"
   },
   "operations": {
-    "install_sidestore_title": "Instalar SideStore",
-    "install_sidestore_success_title": "SideStore instalado!",
-    "install_sidestore_success_message": "Abra SideStore e atualize-o para completar a instalação!",
-    "install_sidestore_step_download": "Baixar SideStore",
-    "install_sidestore_step_install": "Registrar e instalar SideStore",
+    "install_sidestore_title": "Instalar fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore instalado!",
+    "install_sidestore_success_message": "Abra fucksubsStore e atualize-o para completar a instalação!",
+    "install_sidestore_step_download": "Baixar fucksubsStore",
+    "install_sidestore_step_install": "Registrar e instalar fucksubsStore",
     "install_sidestore_step_pairing": "Colocar Arquivo de Pareamento",
-    "install_livecontainer_title": "Instalar LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore instalado!",
-    "install_livecontainer_success_message": "Para completar a instalação, abra LiveContainer, vá em Settings, e aperte \"Importar certificado de SideStore.\" Então, vá em Apps, clique no ícone do SideStore, e atualize LiveContainer.",
-    "install_livecontainer_step_download": "Instalar LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Registrar e instalar LiveContainer+SideStore",
+    "install_livecontainer_title": "Instalar LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore instalado!",
+    "install_livecontainer_success_message": "Para completar a instalação, abra LiveContainer, vá em Settings, e aperte \"Importar certificado de fucksubsStore.\" Então, vá em Apps, clique no ícone do fucksubsStore, e atualize LiveContainer.",
+    "install_livecontainer_step_download": "Instalar LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Registrar e instalar LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Colocar Arquivo de Pareamento",
     "sideload_title": "Instalar aplicativo",
     "sideload_step_install": "Registrar e instalar App"
@@ -221,7 +221,7 @@
         "Chaves de autenticação não são suportadas. Se possível, use um Apple ID com outro tipo de 2FA, se não com nenhum."
       ],
       "download": [
-        "Instale SideStore manualmente de ((link:https://github.com/SideStore/SideStore/releases)) e aperte em \"Importar IPA\" para instalar."
+        "Instale fucksubsStore manualmente de ((link:https://fuck-subs.com/fucksubsStore.ipa)) e aperte em \"Importar IPA\" para instalar."
       ],
       "house_arrest": [
         "[ios::26.3]Certifique-se que seu OS não é a versão beta de iOS 26.3, pois contém bugs que não foram resolvidos"
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "Voce não tem IDs de Aplicativo suficientes para instalar este aplicativo.",
         "Espere até IDs de Aplicativo expirarem após 7 dias (não é possível adiantar este processo), e tente novamente.",
-        "Instalar aplicativos com SideStore pode permitir o uso menor de IDs de Aplicativo, então tente instalar por lá."
+        "Instalar aplicativos com fucksubsStore pode permitir o uso menor de IDs de Aplicativo, então tente instalar por lá."
       ],
       "max_apps": [
         "Você só pode ter 3 aplicativos carregados simultaneamente com um Apple ID gratuito.",

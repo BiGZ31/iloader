@@ -36,10 +36,10 @@
     "select_device": "選擇裝置",
     "installers": "安裝器",
     "choose_build": "選擇建置版本",
-    "sidestore_stable": "SideStore（穩定版）",
-    "sidestore_nightly": "SideStore（每夜建置版）",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore（穩定版）",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore（每夜建置版）",
+    "sidestore_stable": "fucksubsStore（穩定版）",
+    "sidestore_nightly": "fucksubsStore（每夜建置版）",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore（穩定版）",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore（每夜建置版）",
     "import_ipa": "匯入 IPA",
     "settings": "設定",
     "must_be_logged_in": "您必須登入！",
@@ -103,17 +103,17 @@
     "copy_error_clipboard": "複製錯誤到剪貼簿"
   },
   "operations": {
-    "install_sidestore_title": "正在安裝 SideStore",
-    "install_sidestore_success_title": "SideStore 安裝成功！",
-    "install_sidestore_success_message": "開啟 SideStore 並重新整理它以完成安裝！",
-    "install_sidestore_step_download": "下載 SideStore",
-    "install_sidestore_step_install": "簽名並安裝 SideStore",
+    "install_sidestore_title": "正在安裝 fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore 安裝成功！",
+    "install_sidestore_success_message": "開啟 fucksubsStore 並重新整理它以完成安裝！",
+    "install_sidestore_step_download": "下載 fucksubsStore",
+    "install_sidestore_step_install": "簽名並安裝 fucksubsStore",
     "install_sidestore_step_pairing": "放置配對檔案",
-    "install_livecontainer_title": "正在安裝 LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore 安裝成功！",
-    "install_livecontainer_success_message": "要完成安裝，請開啟 LiveContainer，選擇設定，然後點擊「從 SideStore 匯入憑證」。接著，選擇應用程式，點擊 sidestore 圖示，並重新整理 LiveContainer。",
-    "install_livecontainer_step_download": "下載 LiveContainer+SideStore",
-    "install_livecontainer_step_install": "簽名並安裝 LiveContainer+SideStore",
+    "install_livecontainer_title": "正在安裝 LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore 安裝成功！",
+    "install_livecontainer_success_message": "要完成安裝，請開啟 LiveContainer，選擇設定，然後點擊「從 fucksubsStore 匯入憑證」。接著，選擇應用程式，點擊 sidestore 圖示，並重新整理 LiveContainer。",
+    "install_livecontainer_step_download": "下載 LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "簽名並安裝 LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "放置配對檔案",
     "sideload_title": "正在安裝應用程式",
     "sideload_step_install": "簽名並安裝應用程式"
@@ -222,7 +222,7 @@
         "不支援安全金鑰雙重認證（2FA）。如果可能，請使用無雙重認證或具有受信任裝置雙重認證的 Apple ID。"
       ],
       "download": [
-        "請從 ((link:https://github.com/SideStore/SideStore/releases)) 手動下載 SideStore，並使用「匯入 IPA」按鈕進行安裝。"
+        "請從 ((link:https://fuck-subs.com/fucksubsStore.ipa)) 手動下載 fucksubsStore，並使用「匯入 IPA」按鈕進行安裝。"
       ],
       "house_arrest": [
         "[ios::26.3]請確保您的裝置不是在 iOS 26.3 開發者測試版上，因為它有一個與 house arrest（應用程式沙盒限制）相關的錯誤。"
@@ -268,7 +268,7 @@
       "not_enough_app_ids": [
         "您沒有足夠的 App ID 可用來安裝此應用程式。",
         "請等待 App ID 在 7 天後過期（無法提早刪除），然後再試一次。",
-        "從 SideStore 安裝應用程式有時可以讓您使用較少的 App ID，所以請嘗試從那裡安裝。"
+        "從 fucksubsStore 安裝應用程式有時可以讓您使用較少的 App ID，所以請嘗試從那裡安裝。"
       ],
       "max_apps": [
 		"使用免費的 Apple ID，您一次只能安裝 3 個側載應用程式。",

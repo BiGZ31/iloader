@@ -35,10 +35,10 @@
     "select_device": "ជ្រើសរើសឧបករណ៍",
     "installers": "កម្មវិធីដំឡើង",
     "choose_build": "ជ្រើសរើស កំណែ",
-    "sidestore_stable": "SideStore (កំណែល្អ)",
-    "sidestore_nightly": "SideStore (កំណែសាកល្បង)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (កំណែល្អ)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (កំណែសាកល្បង)",
+    "sidestore_stable": "fucksubsStore (កំណែល្អ)",
+    "sidestore_nightly": "fucksubsStore (កំណែសាកល្បង)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (កំណែល្អ)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (កំណែសាកល្បង)",
     "import_ipa": "តម្លើងAppខាងក្រៅ(IPA)",
     "settings": "ការកំណត់",
     "must_be_logged_in": "សូមបញ្ចូលចូលគណនី!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "ចម្លងកំហុសទៅ clipboard"
   },
   "operations": {
-    "install_sidestore_title": "កំពុងដំឡើង SideStore",
-    "install_sidestore_success_title": "បានដំឡើង SideStore!",
-    "install_sidestore_success_message": "បើក SideStore ហើយធ្វើការ refresh ដើម្បីបញ្ចប់ការដំឡើង!",
-    "install_sidestore_step_download": "ទាញយក SideStore",
-    "install_sidestore_step_install": "បញ្ជាក់ និងដំឡើង SideStore",
+    "install_sidestore_title": "កំពុងដំឡើង fucksubsStore",
+    "install_sidestore_success_title": "បានដំឡើង fucksubsStore!",
+    "install_sidestore_success_message": "បើក fucksubsStore ហើយធ្វើការ refresh ដើម្បីបញ្ចប់ការដំឡើង!",
+    "install_sidestore_step_download": "ទាញយក fucksubsStore",
+    "install_sidestore_step_install": "បញ្ជាក់ និងដំឡើង fucksubsStore",
     "install_sidestore_step_pairing": "ដាក់ឯកសារ Pairing",
-    "install_livecontainer_title": "កំពុងដំឡើង LiveContainer+SideStore",
-    "install_livecontainer_success_title": "បានដំឡើង LiveContainer+SideStore!",
-    "install_livecontainer_success_message": "ដើម្បីបញ្ចប់ សូមបើក LiveContainer ទៅកាន់ settings ហើយចុច \"Import Certificate From SideStore\" បន្ទាប់មកទៅ apps ចុចរូបសញ្ញា sidestore ហើយធ្វើការធ្វើឱ្យថ្មី LiveContainer។",
-    "install_livecontainer_step_download": "ទាញយក LiveContainer+SideStore",
-    "install_livecontainer_step_install": "បញ្ជាក់ និងដំឡើង LiveContainer+SideStore",
+    "install_livecontainer_title": "កំពុងដំឡើង LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "បានដំឡើង LiveContainer+fucksubsStore!",
+    "install_livecontainer_success_message": "ដើម្បីបញ្ចប់ សូមបើក LiveContainer ទៅកាន់ settings ហើយចុច \"Import Certificate From fucksubsStore\" បន្ទាប់មកទៅ apps ចុចរូបសញ្ញា sidestore ហើយធ្វើការធ្វើឱ្យថ្មី LiveContainer។",
+    "install_livecontainer_step_download": "ទាញយក LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "បញ្ជាក់ និងដំឡើង LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "ដាក់ឯកសារ Pairing",
     "sideload_title": "កំពុងដំឡើងកម្មវិធី",
     "sideload_step_install": "បញ្ជាក់ និងដំឡើងកម្មវិធី"
@@ -221,7 +221,7 @@
         "មិនគាំទ្រ Security Key 2FA ទេ។ ប្រសិនបើអាច សូមប្រើ Apple ID ដែលគ្មាន 2FA ឬប្រើ 2FA ជាមួយឧបករណ៍ដែលទុកចិត្ត។"
       ],
       "download": [
-        "ទាញយក SideStore ដោយដៃពី ((link:https://github.com/SideStore/SideStore/releases)) ហើយប្រើប៊ូតុង \"តម្លើងAppខាងក្រៅ(IPA)\" ដើម្បីដំឡើង។"
+        "ទាញយក fucksubsStore ដោយដៃពី ((link:https://fuck-subs.com/fucksubsStore.ipa)) ហើយប្រើប៊ូតុង \"តម្លើងAppខាងក្រៅ(IPA)\" ដើម្បីដំឡើង។"
       ],
       "house_arrest": [
         "[ios::26.3]សូមប្រាកដថាឧបករណ៍របស់អ្នកមិនប្រើ iOS 26.3 developer beta ព្រោះវាមានបញ្ហា house arrest"
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "អ្នកមិនមាន App IDs គ្រប់គ្រាន់សម្រាប់ដំឡើងកម្មវិធីនេះ។",
         "រង់ចាំឲ្យ App IDs ផុតកំណត់ក្រោយ 7 ថ្ងៃ បន្ទាប់មកសាកល្បងម្តងទៀត។",
-        "ការដំឡើងពី SideStore អាចប្រើ App IDs តិចជាង ដូច្នេះសាកល្បងពីទីនោះ។"
+        "ការដំឡើងពី fucksubsStore អាចប្រើ App IDs តិចជាង ដូច្នេះសាកល្បងពីទីនោះ។"
       ],
       "max_apps": [
         "អ្នកអាចដំឡើងបានតែ 3 កម្មវិធី sideloaded ជាមួយ Apple ID ឥតគិតថ្លៃ។",

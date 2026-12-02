@@ -36,7 +36,7 @@ type SettingsProps = {
 // ];
 // new mac/windows servers
 let anisetteServers = [
-  ["new.ani.sidestore.io", "SideStore (Mac, .io)"],
+  ["new.ani.sidestore.io", "Mac (.io)"],
   ["mac-ani.jkcoxson.com", "Jkcoxson (Mac)"],
   ["ani3.stikstore.app", "StikStore (Mac)"],
   // works ~50% of the time, and doesn't work with SMS 2FA

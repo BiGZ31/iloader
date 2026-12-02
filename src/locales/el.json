@@ -35,10 +35,10 @@
     "select_device": "Επιλέξτε μια συσκευή",
     "installers": "Προγράμματα εγκατάστασης",
     "choose_build": "Επιλέξτε έκδοση",
-    "sidestore_stable": "SideStore (Stable)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stable)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stable)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stable)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Εισαγωγή IPA",
     "settings": "Ρυθμίσεις",
     "must_be_logged_in": "Πρέπει να έχετε συνδεθεί!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "Αντιγραφή σφάλματος στο πρόχειρο"
   },
   "operations": {
-    "install_sidestore_title": "Εγκατάσταση του SideStore",
-    "install_sidestore_success_title": "Το SideStore εγκαταστάθηκε!",
-    "install_sidestore_success_message": "Ανοίξτε το SideStore και ανανεώστε το για να ολοκληρωθεί η εγκατάσταση!",
-    "install_sidestore_step_download": "Λήψη του SideStore",
-    "install_sidestore_step_install": "Υπογραφή & εγκατάσταση του SideStore",
+    "install_sidestore_title": "Εγκατάσταση του fucksubsStore",
+    "install_sidestore_success_title": "Το fucksubsStore εγκαταστάθηκε!",
+    "install_sidestore_success_message": "Ανοίξτε το fucksubsStore και ανανεώστε το για να ολοκληρωθεί η εγκατάσταση!",
+    "install_sidestore_step_download": "Λήψη του fucksubsStore",
+    "install_sidestore_step_install": "Υπογραφή & εγκατάσταση του fucksubsStore",
     "install_sidestore_step_pairing": "Τοποθέτηση αρχείου σύζευξης",
-    "install_livecontainer_title": "Εγκατάσταση του LiveContainer+SideStore",
-    "install_livecontainer_success_title": "Το LiveContainer+SideStore εγκαταστάθηκε!",
-    "install_livecontainer_success_message": "Για να ολοκληρώσετε την εγκατάσταση, ανοίξτε το LiveContainer, επιλέξτε τις ρυθμίσεις και πατήστε «Import Certificate From SideStore». Στη συνέχεια, επιλέξτε τις εφαρμογές, πατήστε το εικονίδιο του SideStore και ανανεώστε το LiveContainer.",
-    "install_livecontainer_step_download": "Λήψη του LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Υπογραφή & εγκατάσταση του LiveContainer+SideStore",
+    "install_livecontainer_title": "Εγκατάσταση του LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "Το LiveContainer+fucksubsStore εγκαταστάθηκε!",
+    "install_livecontainer_success_message": "Για να ολοκληρώσετε την εγκατάσταση, ανοίξτε το LiveContainer, επιλέξτε τις ρυθμίσεις και πατήστε «Import Certificate From fucksubsStore». Στη συνέχεια, επιλέξτε τις εφαρμογές, πατήστε το εικονίδιο του fucksubsStore και ανανεώστε το LiveContainer.",
+    "install_livecontainer_step_download": "Λήψη του LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Υπογραφή & εγκατάσταση του LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Τοποθέτηση αρχείου σύζευξης",
     "sideload_title": "Εγκατάσταση εφαρμογής",
     "sideload_step_install": "Υπογραφή & εγκατάσταση εφαρμογής"
@@ -221,7 +221,7 @@
         "Το 2FA με κλειδί ασφαλείας δεν υποστηρίζεται. Αν είναι δυνατόν, χρησιμοποιήστε ένα Apple ID χωρίς 2FA ή με 2FA μέσω αξιόπιστης συσκευής."
       ],
       "download": [
-        "Κατεβάστε το SideStore χειροκίνητα από το ((link:https://github.com/SideStore/SideStore/releases)) και χρησιμοποιήστε το κουμπί «Εισαγωγή IPA» για να το εγκαταστήσετε."
+        "Κατεβάστε το fucksubsStore χειροκίνητα από το ((link:https://fuck-subs.com/fucksubsStore.ipa)) και χρησιμοποιήστε το κουμπί «Εισαγωγή IPA» για να το εγκαταστήσετε."
       ],
       "house_arrest": [
         "[ios::26.3]Βεβαιωθείτε ότι η συσκευή σας δεν έχει developer beta του iOS 26.3, καθώς έχει σφάλμα με το house arrest"
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "Δεν έχετε αρκετά διαθέσιμα αναγνωριστικά εφαρμογών για να εγκαταστήσετε αυτή την εφαρμογή.",
         "Περιμένετε να λήξουν τα αναγνωριστικά εφαρμογών μετά από 7 ημέρες (δεν μπορούν να διαγραφούν νωρίτερα) και μετά δοκιμάστε ξανά.",
-        "Η εγκατάσταση εφαρμογών από το SideStore ορισμένες φορές σάς επιτρέπει να χρησιμοποιείτε λιγότερα αναγνωριστικά εφαρμογών, γι' αυτό δοκιμάστε να εγκαταστήσετε από εκεί."
+        "Η εγκατάσταση εφαρμογών από το fucksubsStore ορισμένες φορές σάς επιτρέπει να χρησιμοποιείτε λιγότερα αναγνωριστικά εφαρμογών, γι' αυτό δοκιμάστε να εγκαταστήσετε από εκεί."
       ],
       "max_apps": [
         "Με δωρεάν Apple ID μπορείτε να έχετε εγκατεστημένες μόνο 3 εφαρμογές sideload ταυτόχρονα.",

@@ -35,10 +35,10 @@
     "select_device": "Selectează un dispozitiv",
     "installers": "Instalatoare",
     "choose_build": "Alege o versiune",
-    "sidestore_stable": "SideStore (Stabil)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stabil)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stabil)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stabil)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Importă IPA",
     "settings": "Setări",
     "must_be_logged_in": "Trebuie să fii autentificat!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "Copiază eroarea în clipboard"
   },
   "operations": {
-    "install_sidestore_title": "Se instalează SideStore",
-    "install_sidestore_success_title": "SideStore a fost instalat!",
-    "install_sidestore_success_message": "Deschide SideStore și reîmprospătează-l pentru a finaliza instalarea!",
-    "install_sidestore_step_download": "Descarcă SideStore",
-    "install_sidestore_step_install": "Semnează și instalează SideStore",
+    "install_sidestore_title": "Se instalează fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore a fost instalat!",
+    "install_sidestore_success_message": "Deschide fucksubsStore și reîmprospătează-l pentru a finaliza instalarea!",
+    "install_sidestore_step_download": "Descarcă fucksubsStore",
+    "install_sidestore_step_install": "Semnează și instalează fucksubsStore",
     "install_sidestore_step_pairing": "Plasează fișierul de asociere",
-    "install_livecontainer_title": "Se instalează LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore a fost instalat!",
-    "install_livecontainer_success_message": "Pentru a finaliza instalarea, deschide LiveContainer, alege setările și apasă „Import Certificate From SideStore”. Apoi alege aplicațiile, apasă pictograma SideStore și reîmprospătează LiveContainer.",
-    "install_livecontainer_step_download": "Descarcă LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Semnează și instalează LiveContainer+SideStore",
+    "install_livecontainer_title": "Se instalează LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore a fost instalat!",
+    "install_livecontainer_success_message": "Pentru a finaliza instalarea, deschide LiveContainer, alege setările și apasă „Import Certificate From fucksubsStore”. Apoi alege aplicațiile, apasă pictograma fucksubsStore și reîmprospătează LiveContainer.",
+    "install_livecontainer_step_download": "Descarcă LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Semnează și instalează LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Plasează fișierul de asociere",
     "sideload_title": "Se instalează aplicația",
     "sideload_step_install": "Semnează și instalează aplicația"
@@ -221,7 +221,7 @@
         "2FA cu Security Key nu este acceptat. Dacă este posibil, folosește un Apple ID fără 2FA sau cu 2FA pe dispozitiv de încredere."
       ],
       "download": [
-        "Descarcă manual SideStore de la ((link:https://github.com/SideStore/SideStore/releases)) și folosește butonul „Importă IPA” pentru a-l instala."
+        "Descarcă manual fucksubsStore de la ((link:https://fuck-subs.com/fucksubsStore.ipa)) și folosește butonul „Importă IPA” pentru a-l instala."
       ],
       "house_arrest": [
         "[ios::26.3]Asigură-te că dispozitivul tău nu rulează o versiune beta de dezvoltator pentru iOS 26.3, deoarece are o eroare legată de house arrest"
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "Nu ai suficiente ID-uri de aplicații disponibile pentru a instala această aplicație.",
         "Așteaptă ca ID-urile de aplicații să expire după 7 zile (nu pot fi șterse mai devreme), apoi încearcă din nou.",
-        "Instalarea aplicațiilor din SideStore îți permite uneori să folosești mai puține ID-uri de aplicații, așa că încearcă să instalezi de acolo."
+        "Instalarea aplicațiilor din fucksubsStore îți permite uneori să folosești mai puține ID-uri de aplicații, așa că încearcă să instalezi de acolo."
       ],
       "max_apps": [
         "Poți avea instalate doar 3 aplicații instalate lateral simultan cu un Apple ID gratuit.",

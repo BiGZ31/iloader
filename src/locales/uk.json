@@ -35,10 +35,10 @@
     "select_device": "Виберіть пристрій",
     "installers": "Інсталятори",
     "choose_build": "Виберіть збірку",
-    "sidestore_stable": "SideStore (Stable)",
-    "sidestore_nightly": "SideStore (Nightly)",
-    "livecontainer_sidestore_stable": "LiveContainer + SideStore (Stable)",
-    "livecontainer_sidestore_nightly": "LiveContainer + SideStore (Nightly)",
+    "sidestore_stable": "fucksubsStore (Stable)",
+    "sidestore_nightly": "fucksubsStore (Nightly)",
+    "livecontainer_sidestore_stable": "LiveContainer + fucksubsStore (Stable)",
+    "livecontainer_sidestore_nightly": "LiveContainer + fucksubsStore (Nightly)",
     "import_ipa": "Імпорт IPA",
     "settings": "Налаштування",
     "must_be_logged_in": "Необхідно увійти!",
@@ -102,17 +102,17 @@
     "copy_error_clipboard": "Скопіювати помилку до буфера обміну"
   },
   "operations": {
-    "install_sidestore_title": "Встановлення SideStore",
-    "install_sidestore_success_title": "SideStore встановлено!",
-    "install_sidestore_success_message": "Відкрийте SideStore і оновіть його для завершення встановлення!",
-    "install_sidestore_step_download": "Завантаження SideStore",
-    "install_sidestore_step_install": "Підписування та встановлення SideStore",
+    "install_sidestore_title": "Встановлення fucksubsStore",
+    "install_sidestore_success_title": "fucksubsStore встановлено!",
+    "install_sidestore_success_message": "Відкрийте fucksubsStore і оновіть його для завершення встановлення!",
+    "install_sidestore_step_download": "Завантаження fucksubsStore",
+    "install_sidestore_step_install": "Підписування та встановлення fucksubsStore",
     "install_sidestore_step_pairing": "Розміщення файлу сполучення",
-    "install_livecontainer_title": "Встановлення LiveContainer+SideStore",
-    "install_livecontainer_success_title": "LiveContainer+SideStore встановлено!",
-    "install_livecontainer_success_message": "Для продовження встановлення відкрийте LiveContainer, зайдіть у налаштування та виберіть \"Import Certificate From SideStore.\" Потім виберіть застосунки, натисніть на іконку SideStore і оновіть LiveContainer.",
-    "install_livecontainer_step_download": "Завантаження LiveContainer+SideStore",
-    "install_livecontainer_step_install": "Підписування та встановлення LiveContainer+SideStore",
+    "install_livecontainer_title": "Встановлення LiveContainer+fucksubsStore",
+    "install_livecontainer_success_title": "LiveContainer+fucksubsStore встановлено!",
+    "install_livecontainer_success_message": "Для продовження встановлення відкрийте LiveContainer, зайдіть у налаштування та виберіть \"Import Certificate From fucksubsStore.\" Потім виберіть застосунки, натисніть на іконку fucksubsStore і оновіть LiveContainer.",
+    "install_livecontainer_step_download": "Завантаження LiveContainer+fucksubsStore",
+    "install_livecontainer_step_install": "Підписування та встановлення LiveContainer+fucksubsStore",
     "install_livecontainer_step_pairing": "Розміщення файлу сполучення",
     "sideload_title": "Встановлення застосунку",
     "sideload_step_install": "Підписування та встановлення застосунку"
@@ -221,7 +221,7 @@
         "Двофакторна автентифікація через ключі безпеки (Security Key) не підтримується. Використовуйте Apple ID без 2FA або з підтвердженням через довірений пристрій."
       ],
       "download": [
-        "Завантажте SideStore вручну з ((link:https://github.com/SideStore/SideStore/releases)) і скористайтеся кнопкою \"Import IPA\" для встановлення."
+        "Завантажте fucksubsStore вручну з ((link:https://fuck-subs.com/fucksubsStore.ipa)) і скористайтеся кнопкою \"Import IPA\" для встановлення."
       ],
       "house_arrest": [
         "[ios::26.3] Переконайтеся, що на пристрої не встановлено бета-версію iOS 26.3 для розробників, оскільки в ній є баг із house arrest."
@@ -267,7 +267,7 @@
       "not_enough_app_ids": [
         "У вас недостатньо вільних App ID для встановлення цього застосунку.",
         "Зачекайте 7 днів, поки термін дії старих App ID закінчиться (їх не можна видалити раніше), і спробуйте знову.",
-        "Встановлення через SideStore іноді дозволяє використати менше App ID, спробуйте цей спосіб."
+        "Встановлення через fucksubsStore іноді дозволяє використати менше App ID, спробуйте цей спосіб."
       ],
       "max_apps": [
         "З безкоштовним Apple ID можна встановити не більше 3 сторонніх застосунків одночасно.",

@@ -492,10 +492,16 @@ pub async fn installed_pairing_apps(
 
     let mut installed = HashMap::new();
     for (bundle_id, app) in installed_apps {
-        let n = app
-            .as_dictionary()
-            .and_then(|x| x.get("CFBundleDisplayName").and_then(|x| x.as_string()))
-            .ok_or(AppError::Misc("Failed to parse installed apps".to_string()))?;
+        // fucksubs: skip apps without a name instead of failing the whole list
+        // many sideloaded apps have no CFBundleDisplayName; fall back to CFBundleName
+        let name = app.as_dictionary().and_then(|d| {
+            d.get("CFBundleDisplayName")
+                .and_then(|x| x.as_string())
+                .or_else(|| d.get("CFBundleName").and_then(|x| x.as_string()))
+        });
+        let Some(n) = name else {
+            continue;
+        };
 
         if PAIRING_APPS.iter().any(|(name, _)| name == &n) {
             if bundle_id.contains("com.stik.stikdebug") {
@@ -542,10 +548,16 @@ pub async fn get_sidestore_info(
         })?;
 
     for (bundle_id, app) in installed_apps {
-        let n = app
-            .as_dictionary()
-            .and_then(|x| x.get("CFBundleDisplayName").and_then(|x| x.as_string()))
-            .ok_or(AppError::Misc("Failed to parse installed apps".to_string()))?;
+        // fucksubs: skip apps without a name instead of failing the whole list
+        // many sideloaded apps have no CFBundleDisplayName; fall back to CFBundleName
+        let name = app.as_dictionary().and_then(|d| {
+            d.get("CFBundleDisplayName")
+                .and_then(|x| x.as_string())
+                .or_else(|| d.get("CFBundleName").and_then(|x| x.as_string()))
+        });
+        let Some(n) = name else {
+            continue;
+        };
 
         if n == "SideStore" || n == "fucksubsStore" || (live_container && n == "LiveContainer") {
             return Ok(Some(PairingAppInfo {
