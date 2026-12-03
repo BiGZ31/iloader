@@ -155,13 +155,19 @@ async fn generate_rppairing(
     provider: &dyn IdeviceProvider,
     hostname: &str,
 ) -> Result<RpPairingFile, IdeviceError> {
-    let service = RemotePairingLockdownService::connect(&*provider).await?;
-    let mut client = service.into_client(&hostname).expect("no socket");
-
+    // fucksubs: connect twice on fresh lockdown channels, like jkcoxson's idevice_pair
+    // ("Pairing through lockdown" -> "Saving the pairing on the device"). The first pass
+    // runs pair-setup; the second runs pair-verify with the new file. With a single pass,
+    // iOS 26.7+/27 reset the wireless RPPairing tunnel (10.7.0.1:49152, ConnectionReset)
+    // while idevice_pair-made files work. Needs proper testing on iOS 27.
     let mut pairing_file = RpPairingFile::generate(&hostname);
-    client
-        .connect(&mut pairing_file, async || "000000".to_string())
-        .await?;
+    for _ in 0..2 {
+        let service = RemotePairingLockdownService::connect(&*provider).await?;
+        let mut client = service.into_client(&hostname)?;
+        client
+            .connect(&mut pairing_file, async || "000000".to_string())
+            .await?;
+    }
 
     Ok(pairing_file)
 }
@@ -344,7 +350,8 @@ pub async fn pairing_file(
         return Ok(plist_to_xml_bytes(&lockdown_dict));
     }
 
-    let cache_key = format!("rppairing1.1_file_{}", device.udid);
+    // fucksubs: bumped from 1.1 so RPPairings cached before the two-pass connect get regenerated
+    let cache_key = format!("rppairing1.2_file_{}", device.udid);
 
     let cached_rppairing = with_pairing_storage(app, |storage| {
         storage.retrieve_data(&cache_key).map_err(|e| {
@@ -427,7 +434,7 @@ pub async fn delete_stored_rppairing(
         }
     };
 
-    let cache_key = format!("rppairing1.1_file_{}", device.info.udid);
+    let cache_key = format!("rppairing1.2_file_{}", device.info.udid);
     let host_label_key = format!("host_label_{}", device.info.udid);
 
     with_pairing_storage(&app, |storage| {
@@ -451,7 +458,7 @@ pub async fn has_stored_rppairing(device: DeviceInfo, app: AppHandle) -> Result<
     if is_ios_version_below(&device.version, 17, 4) {
         return Ok(true);
     }
-    let cache_key = format!("rppairing1.1_file_{}", device.udid);
+    let cache_key = format!("rppairing1.2_file_{}", device.udid);
 
     with_pairing_storage(&app, |storage| {
         storage.retrieve_data(&cache_key).map_err(|e| {
